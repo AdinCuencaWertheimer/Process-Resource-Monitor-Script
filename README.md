@@ -1,5 +1,5 @@
 # Process Resource Monitor
-A PowerShell utility for monitoring running Windows processes and identifying applications with high CPU and memory usage.
+A PowerShell script for monitoring running Windows processes and identifying applications with high CPU and memory usage.
 
 ## Overview
 High resource utilization can affect system performance. This script monitors running processes over a defined 30-second interval, tracks resource usage, and identifies processes that exceed configured CPU and memory thresholds.
